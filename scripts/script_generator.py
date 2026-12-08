@@ -34,7 +34,7 @@ class ScriptGenerator:
     def __init__(self):
         self.use_ollama = os.getenv('USE_OLLAMA', 'true').lower() == 'true'
         self.ollama_model = os.getenv('OLLAMA_MODEL', 'llama3.1:8b')
-        self.groq_model = os.getenv('GROQ_MODEL', 'llama-3.1-8b-instant')
+        self.groq_model = os.getenv('GROQ_MODEL', 'openai/gpt-oss-20b')
         self.groq_api_key = os.getenv('GROQ_API_KEY')
         
     def generate_script(self, topic: str, duration: int = 60) -> Dict[str, str]:
